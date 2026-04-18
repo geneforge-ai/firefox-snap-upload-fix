@@ -64,6 +64,11 @@ sudo apt install firefox
 - Firefox 149.x (Snap)
 - NVIDIA DGX Spark
 
+### DGX Spark Specifics
+This toolkit was developed and battle-tested on the **NVIDIA DGX Spark** (Grace Blackwell architecture). The Snap confinement issues are particularly prevalent on headless/server-oriented Ubuntu installations like DGX OS, where `xdg-desktop-portal` integration may be incomplete out-of-the-box.
+
+If you are running DGX OS 7.x and experiencing silent upload failures in Firefox, start with **Option 3** (the diagnostic script) — it will detect the exact portal/permission state of your system.
+
 ## License
 
 MIT — feel free to use, modify, and share.
